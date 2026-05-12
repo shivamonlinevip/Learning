@@ -1,4 +1,4 @@
 # Learning
 learning github
 <br>
-Author - Shivam Kumar
+Author - Shivam Kumar Soni
